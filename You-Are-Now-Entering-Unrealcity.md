@@ -3,6 +3,7 @@
 https://knownorigin.io/artists/0x3311D6D155a6D30e01A628D4cD64F3212E87e12A
 
 ## What This Is
+
      It’s probably best to start with what this article’s not going to do.
 
      It’s not going to assume any specialist knowledge on your part, because you don’t need any. It’s not going to exclude you with in-group hipster slanguage. And it’s not going to tell you what kind of cryptoart sells or what kind of cryptoart you should make.
@@ -14,6 +15,7 @@ https://knownorigin.io/artists/0x3311D6D155a6D30e01A628D4cD64F3212E87e12A
      Which is exactly what I’m trying to avoid.
 
 ## Maslow’s Hammer
+
      I’m not a visual artist by sensibility or training. My background is literary: I teach English for a living, I work for a charity that facilitates professional development for teachers by linking them with writers and academics, I’ve published poems and short stories and I’m working on a novel. Words are my homeland, but pictures are a nice place to visit, and like all tourism the ultimate aim is “…to arrive where we started / And know the place for the first time.”
 
      With words, failure matters. As a writer, I am a soufflé: if it doesn’t work, I failed. With pictures, I am a maker of soufflés: if it doesn’t work, it failed, and I can just have a go at something easier. So this all began from the idea that playing around with the visual arts might be a nice amuse bouche between literary courses.
@@ -28,6 +30,7 @@ And as soon as you make a picture that interests you out of these initial cavema
      I’ve just started to expand my palette a bit and create satirical cartoons as well as fantastical lysergic landscapes, so I’m looking for a resource that allows me to add and manipulate text better than I can with my current toolbox: let your method inspire your creativity and let your creativity inspire your method. If you happen to know of one, hit me up on Twitter at @UnrealcityArt.
 
 ## Filthy Lucre
+
      I graduated quickly from private to public on Deep Dream, and then to posting on Creary (https://creary.net) . Creary is a lovely site that attaches its own cryptocurrency, crea, in various ways to reward both creators and curators. I still use Creary but I lack the skills to exchange crea for sterling and, as I’m not interested in trading cryptocurrency per se, that was an issue for me.
 
      For that reason most of my work now goes on Known Origin, which uses a better known cryptocurrency called Ethereum or ETH. There are similar platforms, such as SuperRare (https://superrare.co/), but for now I’m very happy with KO. There’s a gatekeeping procedure to these sites, so you’ll need a small portfolio of a few pictures you’re pleased with before you apply, but the process is easy enough.
@@ -40,6 +43,7 @@ Once you’ve got your wallet, you can start posting. Each time you do, you’ll
      Finally, you’ll need to sign up to a trading platform. I tried Kraken (https://www.kraken.com), which I’m told has great functionality, but personally I found it hard to use, so now I’m on Coinbase (https://www.coinbase.com). You’ll need to supply some security information, the usual photo ID and proof of address, but that can be done quickly online. Zerion will walk you through it, but in essence what you then do is link your wallet to Coinbase and Coinbase to your bank account. This is just a matter of pasting your wallet address (mine is 0x3311D6D155a6D30e01A628D4cD64F3212E87e12A, for example- it’ll start with 0x) and typing your bank account number into Coinbase. Then, go to Zerion, send ETH to Coinbase and put the ETH on the market for sterling. Once it sells, transfer it into your bank account. I tend to wait until I’ve amassed a whole ETH before I do this and I’m just beginning to use the graphs on Zerion, which track exchange rates, to turn ETH into sterling when the price is right.
 
 ## You Are Now Leaving Unrealcity
+
      If you found this article in any way useful, please visit my KO page or get in touch on Twitter. I wouldn’t be here without help and advice from many people, principally the mighty @BlackBoxDotArt, and I’d love to play that forward.
 
      Maybe we’ll all find ourselves collaborating on a project one day.
