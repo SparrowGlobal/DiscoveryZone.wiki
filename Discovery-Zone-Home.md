@@ -2,7 +2,7 @@ Welcome to the DiscoveryZone wiki!
 
 Intro to Crypto Art for Artists
 * Can I become a Crypto Artist?
-* First hand experience of a recent Crypto Artist
+* [You are now entering Unrealcity](https://github.com/SparrowGlobal/DiscoveryZone/wiki/You-Are-Now-Entering-Unrealcity)
 * Setting up your wallet
 * Creating your first piece of art
 * Tokenizing (minting) your work
