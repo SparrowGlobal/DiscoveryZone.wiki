@@ -9,5 +9,5 @@ A clear and concise tutorial for setting up a MetaMask wallet can be found in th
 
 (Note: Step 6 of these instructions is very important.  Save your key phrase somewhere safe (and preferably not just on your device) in case you ever need to set your wallet up on another device.  Without this passphrase you will not be able to recover any of the contents of your wallet.)
 
-Once you have your wallet installed, you need to send some funds to it.  You don't need a lot, just enough to cover the network fees for the contract and the token.  A couple of dollars shhould be more than enough.
+Once you have your wallet installed, you need to send some funds to it.  You don't need a lot, just enough to cover the network fees for the contract and the token.  A couple of dollars should be more than enough.
 
